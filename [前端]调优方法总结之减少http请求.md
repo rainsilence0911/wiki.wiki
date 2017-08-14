@@ -24,3 +24,19 @@
 <div style="background-image: url('a_lot_of_imgs.gif'); 
      background-position: -260px -90px; width: 26px; height: 24px"/>
 ```
+
+## inline-picture 内联图片
+通过使用data: URL模式可以在web页面中包含图片但无需任何额外的http请求。
+
+格式如下：
+```
+data：[<mediatype>][;base64],<data>
+```
+**可以采用html canvas api导出data格式的图片。**
+``` javascript
+var canvas = document.getElementById("canvas");
+//"image/png"
+console.log(canvas.toDataURL());
+//"image/jpeg"
+console.log(canvas.toDataURL("image/jpeg")); 
+```
