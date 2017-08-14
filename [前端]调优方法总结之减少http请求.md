@@ -40,3 +40,11 @@ console.log(canvas.toDataURL());
 //"image/jpeg"
 console.log(canvas.toDataURL("image/jpeg")); 
 ```
+
+# Approach 2 合并脚本和样式表
+一般来说，将脚本和样式表直接放在html中是最节约Http请求的。纯粹而言，内联css和脚本速度是最快的。但是现实中，外联会获得更高的性能。这是因为：
+1. 外联css和脚本将会有机会被浏览器缓存起来。
+2. 动态的Html页面一般不会被配置为可缓存项。
+
+另外，外联css和脚本能够提高组件的重用率
+
