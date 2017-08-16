@@ -86,3 +86,31 @@ window对象有个name属性，该属性有个特征：即在一个窗口(window
 注意，window.name的值只能是字符串的形式，这个字符串的大小最大能允许2M左右甚至更大的一个容量，具体取决于不同的浏览器，但一般是够用了。
 
 ## 4.使用HTML5中新引进的window.postMessage方法来跨域传送数据
+window.postMessage(message,targetOrigin)  方法是html5新引进的特性，可以使用它来向其它的window对象发送消息，无论这个window对象是属于同源或不同源，目前IE8+、FireFox、Chrome、Opera等浏览器都已经支持window.postMessage方法。
+
+调用postMessage方法的window对象是指要接收消息的那一个window对象，该方法的第一个参数message为要发送的消息，类型只能为字符串；第二个参数targetOrigin用来限定接收消息的那个window对象所在的域，如果不想限定域，可以使用通配符 *  。
+
+需要接收消息的window对象，可是通过监听自身的message事件来获取传过来的消息，消息内容储存在该事件对象的data属性中。
+
+上面所说的向其他window对象发送消息，其实就是指一个页面有几个框架的那种情况，因为每一个框架都有一个window对象。在讨论第二种方法的时候，我们说过，不同域的框架间是可以获取到对方的window对象的，而且也可以使用window.postMessage这个方法。下面看一个简单的示例，有两个页面
+
+a页面
+``` html
+<script>
+function onFrameLoaded() {
+    var iframe = document.getElementById("frame");
+    var win = iframe.contentWindow;
+    win.postMessage("abcd");
+</script>
+<iframe src="<cross-domain-url>" id="frame" onload="onFrameLoaded()">
+```
+b页面
+``` html
+<script>
+window.onmessage = function(e) {
+    var event = e || window.event;
+    alert(event.data);//跨域的数据
+};
+</script>
+```
+优点是接收方可以指定域名白名单，缺点是低端浏览器比如IE6、IE7不支持，所以用不用还得根据实际需要来决定。
