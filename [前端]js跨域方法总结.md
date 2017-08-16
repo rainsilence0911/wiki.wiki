@@ -114,3 +114,10 @@ window.onmessage = function(e) {
 </script>
 ```
 优点是接收方可以指定域名白名单，缺点是低端浏览器比如IE6、IE7不支持，所以用不用还得根据实际需要来决定。
+
+## 5.CORS(Cross-Origin Resource Sharing)
+CORS（Cross-Origin Resource Sharing，跨源资源共享）是W3C 的一个工作草案，定义了在必须访问跨源资源时，浏览器与服务器应该如何沟通。CORS 背后的基本思想，就是使用自定义的HTTP 头部让浏览器与服务器进行沟通，从而决定请求或响应是应该成功，还是应该失败。实现此功能非常简单，只需由服务器发送一个响应标头即可。
+```
+Access-Control-Allow-Origin: *
+```
+*这里可以由任意的域名代替。(白名单)
