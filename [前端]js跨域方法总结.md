@@ -121,3 +121,12 @@ CORS（Cross-Origin Resource Sharing，跨源资源共享）是W3C 的一个工�
 Access-Control-Allow-Origin: *
 ```
 *这里可以由任意的域名代替。(白名单)
+
+## 注意点
+可以用HTTP响应头中的X-Frame-Options=sameorigin来禁止客户端使用iframe来进行跨域
+
+使用 X-Frame-Options 有三个可选的值：
+
+* DENY：浏览器拒绝当前页面加载任何Frame页面
+* SAMEORIGIN：frame页面的地址只能为同源域名下的页面
+* ALLOW-FROM：origin为允许frame加载的页面地址
