@@ -9,6 +9,11 @@
 ``` html
 <html>
 <body>
+<!--
+Some html layout code write in here
+-->
+...
+
 <iframe src="../DetectServlet"></iframe>
 </body>
 </html>
