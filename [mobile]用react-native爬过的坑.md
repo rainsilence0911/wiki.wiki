@@ -20,3 +20,10 @@ sudo chown -R \`whoami\` /usr/local
 
 ### 调试方法
 cmd+d后选择remote js debugging。直接可以用chrome来进行调试
+
+### 真机调试的方法和遇到的问题
+直接用xcode打开.xcode.proj文件，在signing这里选择你的account。这时可能会报`Failed to create provisioning profile`，这是因为Bundle Identifier太长所导致。所以你要将这项改短。
+
+将设备连接到mac电脑上，选择你的设备，然后在iphone的设置->通用->设备管理里通过下
+
+在xcode里运行就可以看到效果
