@@ -28,7 +28,7 @@ export default {
 </script>
 ```
 在一开始初始化的时候，即第一次调用computed中的sumProp的时候，做了dependency依赖
-```
+``` javascript
 function defineReactive (
   obj,
   key,
