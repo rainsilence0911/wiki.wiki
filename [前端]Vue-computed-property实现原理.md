@@ -1,5 +1,5 @@
 Vue代码:
-```
+``` vue
 <template>
   <div>
      <input type="button" @click="add" value="add">
