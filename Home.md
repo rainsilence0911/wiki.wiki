@@ -1,5 +1,6 @@
 ## 前端相关
 [\[Vue\]Vue.use实现方法]
+(https://github.com/rainsilence0911/wiki/wiki/Vue.use%E6%BA%90%E7%A0%81%E5%AE%9E%E7%8E%B0%E5%88%86%E6%9E%90)
 
 [\[前端\]调优方法总结](https://github.com/rainsilence0911/wiki/wiki/%5B%E5%89%8D%E7%AB%AF%5D%E8%B0%83%E4%BC%98%E6%96%B9%E6%B3%95%E6%80%BB%E7%BB%93)
 
