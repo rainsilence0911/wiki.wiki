@@ -216,6 +216,7 @@ Observer.prototype.walk = function walk (obj) {
 
 ```
 以下代码可以看出，vuecomponent的数据结构是
+```
 VueComponent Instance
 |- _data
      |- 一般的属性，属性都被defineReactive过，所以getter和setter都带notify功能
@@ -223,3 +224,4 @@ VueComponent Instance
           |- dep
           |- value 保存data的引用
           |- vmCount
+```
