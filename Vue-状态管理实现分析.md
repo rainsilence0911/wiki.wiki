@@ -233,6 +233,26 @@ VueComponent Instance
           |- vmCount
 ```
 
+4）通过new Watcher触发updateComponent，从而render组件tag
+``` javascript
+// 还记得初始注册时候是怎么注册的吗
+    updateComponent = function () {
+      vm._update(vm._render(), hydrating);
+    };
+  
+
+  // we set this to vm._watcher inside the watcher's constructor
+  // since the watcher's initial patch may call $forceUpdate (e.g. inside child
+  // component's mounted hook), which relies on vm._watcher being already defined
+  new Watcher(vm, updateComponent, noop, {
+    before: function before () {
+      if (vm._isMounted && !vm._isDestroyed) {
+        callHook(vm, 'beforeUpdate');
+      }
+    }
+  }, true /* isRenderWatcher */);
+```
+
 ### 更新流程
 触发画面上的任意事件，
 1）通过原生方法触发到invoker里，利用闭包上的vm，将vuecomponent和handler联系在一起
