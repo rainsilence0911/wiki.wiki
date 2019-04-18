@@ -3,14 +3,12 @@
 1. css，通过Html plugin直接放页面
 2. template，直接编译成render方法，render方法中都是createElement方法
 3. script，包装成一个plain object, 包含 lifecycle method, name, __file, _compiled属性
-将2,3包装成一个plain object作为2)的输入
+将2,3包装成一个plain object(Vue instance)作为2)的输入
 
+2) 通过$mount方法，调用createElement=>createComponent。将Vue instance转换成VueComponent Instance。其中VueComponent继承Vue
 
+3）createComponent方法实例化vue component，从而调用_init方法
 ``` javascript
-new Vue()....
-中直接调用的是
-Vue.prototype._init
-
 其中最关键的几句话
     vm._self = vm;
     // 初始化lifecycle
