@@ -1,3 +1,11 @@
+### 创建流程
+1) 通过webpack vue-loader，将vue文件分成3个部分
+1. css，通过Html plugin直接放页面
+2. template，直接编译成render方法，render方法中都是createElement方法
+3. script，包装成一个plain object, 包含 lifecycle method, name, __file, _compiled属性
+将2,3包装成一个plain object作为2)的输入
+
+
 ``` javascript
 new Vue()....
 中直接调用的是
