@@ -3,48 +3,50 @@
 
 下面我简单模拟一个jsonp的实现代码
 ``` javascript
+// transport.js
 // jsonp的实现
-var crossDomain = {
-    data: null,
-    callback: function(data) {
-        this.data = data;
-    },
-    getJSON: function(url) {
-        var target = this;
-        var headTag = document.getElementsByTagName("head")[0];
-        var scriptTag = document.createElement("script");
-        
-        var p = new Promise((resolve, reject)=>{
-            scriptTag.onload = function() {
-                resolve(target.data);
-                headTag.removeChild(scriptTag);
-            };
-        });
-        scriptTag.src = url;
-        
-        headTag.appendChild(scriptTag);
-        
-        return p;
-    }
+export default {
+  jsonp: function(url) {
+    return new Promise((resolve, reject) => {
+      var callbackName = `callback_${new Date().getTime()}_${Math.floor(Math.random() * 100000)}`;
+      var script = document.createElement('script');
+      script.type = "text/javascript";
+      script.src = `${url}?callback=${callbackName}`;
+
+      var responseContainer;
+      window[callbackName] = function(response) {
+        responseContainer = response;
+      };
+
+      script.onload = function() {
+        resolve(responseContainer);
+        responseContainer = undefined;
+        delete window[callbackName];
+        document.removeChild(script);
+      };
+      document.body.appendChild(script);
+    });
+  }
 };
+
 // 业务层面调用jsonp utility
+import transport from "transport";
 function getJsonByCrossDomain(url) {
-	crossDomain.getJSON(url).then(function(data) {
+	transport.jsonp(url).then(function(data) {
 	    alert(data);
 	});
 }
 ```
 ``` html
-<!-- 调用的时候在参数这里传入callback name，这里可以进一步将callback function name封装成通用名，比如?符号 -->
 <input type="button" onclick="getJsonByCrossDomain('
-      http://cross-domain-name/MockServer/ProductServiceServlet?method=crossDomain.callback')">
+      http://cross-domain-name/MockServer/ProductServiceServlet')">
 ```
 服务器端代码可能长这样
 ``` java
 @WebServlet("/ProductServiceServlet")
 public class ProductServiceServlet extends HttpServlet {
 	protected void doGet(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
-		String method = request.getParameter("method");
+		String method = request.getParameter("callback");
 		response.getWriter().append(method + "({\"products\":[{\"name\": \"apple\"}, {\"name\": \"apple2\"}]})");
 	}
 	protected void doPost(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
