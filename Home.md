@@ -7,8 +7,7 @@
 
 [\[前端\]跨域方法总结](https://github.com/rainsilence0911/wiki/wiki/%5B%E5%89%8D%E7%AB%AF%5Djs%E8%B7%A8%E5%9F%9F%E6%96%B9%E6%B3%95%E6%80%BB%E7%BB%93)
 
-[\[前端\]Javascript继承方法总结]
-(https://github.com/rainsilence0911/wiki/wiki/%5B%E5%89%8D%E7%AB%AF%5Djavascript%E7%BB%A7%E6%89%BF%E6%96%B9%E6%B3%95%E6%80%BB%E7%BB%93)
+[\[前端\]Javascript继承方法总结](https://github.com/rainsilence0911/wiki/wiki/%5B%E5%89%8D%E7%AB%AF%5Djavascript%E7%BB%A7%E6%89%BF%E6%96%B9%E6%B3%95%E6%80%BB%E7%BB%93)
 
 [\[前端\]如果客户端出现乌龟监听，如何判断客户端是否支持gzip压缩？](https://github.com/rainsilence0911/wiki/wiki/%5B%E5%89%8D%E7%AB%AF%5D%E5%A6%82%E6%9E%9C%E5%AE%A2%E6%88%B7%E7%AB%AF%E5%AD%98%E5%9C%A8%E4%B9%8C%E9%BE%9F%E7%9B%91%E5%90%AC%EF%BC%8C%E5%A6%82%E4%BD%95%E6%8E%A2%E6%B5%8B%E5%AE%A2%E6%88%B7%E7%AB%AF%E6%98%AF%E5%90%A6%E6%94%AF%E6%8C%81gzip%E5%8E%8B%E7%BC%A9%EF%BC%9F)
 
