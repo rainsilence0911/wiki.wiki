@@ -20,4 +20,4 @@ https://github.com/rainsilence0911/wiki/wiki/%5B%E5%89%8D%E7%AB%AF%5DVue-compute
 [java.util.concurrent.CyclicBarrier实现方法分析](https://github.com/rainsilence0911/jdkSourceCodeAnalysis/wiki/java.util.concurrent.CyclicBarrier%E5%AE%9E%E7%8E%B0%E6%96%B9%E6%B3%95%E5%88%86%E6%9E%90)
 
 ## DB
-[千万级大表优化方案总结](https://github.com/rainsilence0911/jdkSourceCodeAnalysis/wiki/java.util.concurrent.CountDownLatch%E5%AE%9E%E7%8E%B0%E6%96%B9%E6%B3%95%E5%88%86%E6%9E%90)
+[千万级大表优化方案总结](https://github.com/rainsilence0911/wiki/wiki/%E5%8D%83%E4%B8%87%E7%BA%A7%E5%A4%A7%E8%A1%A8%E4%BC%98%E5%8C%96%E6%96%B9%E6%A1%88%E6%80%BB%E7%BB%93)
