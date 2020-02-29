@@ -40,3 +40,16 @@ sudo easy_install pip
 # python3
 curl https://bootstrap.pypa.io/get-pip.py | python3
 ```
+
+安装opencv
+```
+pip install opencv-python==3.4.2.16 -i "https://pypi.doubanio.com/simple/"
+pip install opencv-contrib-python==3.4.2.16 -i "https://pypi.doubanio.com/simple/"
+```
+
+安装tensorflow
+```
+貌似在mac上没有对应的gpu版本
+所以我装了cpu版本的
+pip install tensorflow==1.14 -i "https://pypi.doubanio.com/simple/"
+```
