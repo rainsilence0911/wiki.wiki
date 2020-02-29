@@ -19,3 +19,20 @@ https://developer.nvidia.com/cuda-10.0-download-archive?target_os=Windows&target
 这步需要注册账号
 https://developer.nvidia.com/rdp/form/cudnn-download-survey
 ```
+
+## Macbook
+mac上已经安装了python3，但是同时也安装了python2.直接打python命令出来的是python2，要打python3才会出来python3
+
+针对这点，需要对python进行重命名
+```
+vim ~/.bash_profile
+在打开的编辑器里打
+alias python="/usr/local/bin/python3"
+:wq
+source ~/.bash_profile
+```
+
+安装pip
+```
+sudo easy_install pip
+```
