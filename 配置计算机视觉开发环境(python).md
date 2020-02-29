@@ -34,5 +34,9 @@ source ~/.bash_profile
 
 安装pip
 ```
+# python2
 sudo easy_install pip
+
+# python3
+curl https://bootstrap.pypa.io/get-pip.py | python3
 ```
