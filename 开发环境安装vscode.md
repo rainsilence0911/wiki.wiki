@@ -2,7 +2,19 @@
 
 ## Step2 安装vscode，并建立一个go文件。这时vscode会跳出vscode的go插件
 
-## Step3 安装vscode go插件所需要用到的一系列工具
+## Step3 给vscode设置gopath
+File->preferences->settings
+弹出的框中输入gopath
+
+Edit in settings.json
+弹出以下设置
+```
+{
+    "go.gopath": "输入你的gopath路径"
+}
+```
+
+## Step4 安装vscode go插件所需要用到的一系列工具
 ```
 Installing github.com/mdempsky/gocode FAILED
 Installing github.com/uudashr/gopkgs/v2/cmd/gopkgs FAILED
@@ -22,3 +34,7 @@ Installing github.com/rogpeppe/godef FAILED
 Installing github.com/sqs/goreturns FAILED
 Installing golang.org/x/lint/golint FAILED
 ```
+你会发现自动安装的全部失败
+
+
+
