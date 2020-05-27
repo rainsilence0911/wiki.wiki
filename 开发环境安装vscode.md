@@ -62,5 +62,18 @@ internal\cache\importer.go:15:2: cannot find package "golang.org/x/tools/go/gcex
         C:\workspace\go_path\src\golang.org\x\tools\go\gcexportdata (from $GOPATH)
         C:\Go\src\golang.org\x\tools\go\gcexportdata
 ```
+golang.org/x这些包比较神奇，是不可以通过go get拿到的。需要在github的同名包下拿
 
+同名地址为：https://github.com/golang
+
+我们输入
+```
+cd $GOPATH\src\
+mkdir golang
+cd golang.org
+mkdir x
+git clone https://github.com/golang/tools.git
+```
+
+再次在刚才的地方go install，你可以看到$GOPATH/bin下生成了gocode.exe
 
