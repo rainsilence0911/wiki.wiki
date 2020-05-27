@@ -1,8 +1,8 @@
-# Step1 安装golang
+## Step1 安装golang
 
-# Step2 安装vscode，并建立一个go文件。这时vscode会跳出vscode的go插件
+## Step2 安装vscode，并建立一个go文件。这时vscode会跳出vscode的go插件
 
-# Step3 安装vscode go插件所需要用到的一系列工具
+## Step3 安装vscode go插件所需要用到的一系列工具
 ```
 Installing github.com/mdempsky/gocode FAILED
 Installing github.com/uudashr/gopkgs/v2/cmd/gopkgs FAILED
