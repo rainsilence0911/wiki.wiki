@@ -114,3 +114,20 @@ set GOPROXY=https://goproxy.cn
 go install .\gopkgs\
 ```
 你会发现bin下多出一个gopkgs.exe
+
+### go-outline
+创建文件夹$GOPATH/src/github.com/ramya-rao-a
+
+git clone https://github.com/ramya-rao-a/go-outline.git
+
+进入go-outline直接 go install
+
+### go-symbols
+创建文件夹$GOPATH/github.com/acroca/
+
+git clone https://github.com/acroca/go-symbols.git
+
+进入go-symbols直接 go install
+
+
+
