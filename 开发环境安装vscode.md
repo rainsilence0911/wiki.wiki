@@ -34,7 +34,8 @@ Installing github.com/rogpeppe/godef FAILED
 Installing github.com/sqs/goreturns FAILED
 Installing golang.org/x/lint/golint FAILED
 ```
-你会发现自动安装的全部失败
+你会发现自动安装的全部失败，好，我们一个个来
+### gocode
 
 
 
