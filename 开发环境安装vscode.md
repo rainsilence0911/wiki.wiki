@@ -14,7 +14,17 @@ Edit in settings.json
 }
 ```
 
-## Step4 安装vscode go插件所需要用到的一系列工具
+## Step 4 给系统设置环境变量
+GOPATH的目录结构为：
+```
+GOPATH
+|-bin
+|-pkg
+|-src
+```
+GOBIN: $GOPATH/bin
+
+## Step5 安装vscode go插件所需要用到的一系列工具
 ```
 Installing github.com/mdempsky/gocode FAILED
 Installing github.com/uudashr/gopkgs/v2/cmd/gopkgs FAILED
@@ -36,6 +46,21 @@ Installing golang.org/x/lint/golint FAILED
 ```
 你会发现自动安装的全部失败，好，我们一个个来
 ### gocode
-
+```
+cd $gopath/src
+mkdir github.com
+cd github.com
+mkdir mdempsky
+git clone github.com/mdempsky/gocode
+cd gocode
+go install
+```
+这时，报了以下错误
+```
+internal\cache\importer.go:15:2: cannot find package "golang.org/x/tools/go/gcexportdata" in any of:
+        c:\go\src\golang.org\x\tools\go\gcexportdata (from $GOROOT)
+        C:\workspace\go_path\src\golang.org\x\tools\go\gcexportdata (from $GOPATH)
+        C:\Go\src\golang.org\x\tools\go\gcexportdata
+```
 
 
