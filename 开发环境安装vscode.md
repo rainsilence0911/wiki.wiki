@@ -77,3 +77,34 @@ git clone https://github.com/golang/tools.git
 
 再次在刚才的地方go install，你可以看到$GOPATH/bin下生成了gocode.exe
 
+### gopkgs
+浏览器打开github.com/uudashr/gopkgs/
+```
+cd $GOPATH\src\
+mkdir github.com
+cd github.com
+mkdir uudashr
+cd uudashr
+git clone https://github.com/uudashr/gopkgs.git
+```
+gopkgs因为用了go mod，需要开启代理
+```
+Go 1.13
+go env -w GOPROXY=https://goproxy.cn,direct
+不使用代理的库
+go env -w GOPRIVATE=*.gitlab.com
+
+Go < 1.13
+linux
+export GO111MODULE=on
+win
+set GO111MODULE=on
+
+设置代理
+不开 go mod 代理不生效
+
+linux
+export GOPROXY=https://goproxy.cn
+win
+set GOPROXY=https://goproxy.cn
+```
