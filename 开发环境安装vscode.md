@@ -129,5 +129,27 @@ git clone https://github.com/acroca/go-symbols.git
 
 进入go-symbols直接 go install
 
+### guru
+进入$gopath\src\golang.org\x\tools\cmd\guru直接go install
+
+### gorename
+进入$gopath\src\golang.org\x\tools\cmd\gorename直接go install
+
+### gotests
+创建$go_path\src\github.com\cweill文件夹
+
+git clone https://github.com/cweill/gotests.git
+
+直接go install
+
+### reftools
+```
+navigator to https://github.com/davidrjenni/reftools/ and git clone
+cd go_path\src\github.com\davidrjenni\reftools\cmd\fillstruct
+go install
+```
+
+### goplay
+go get -u github.com/haya14busa/goplay
 
 
