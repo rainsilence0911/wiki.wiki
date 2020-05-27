@@ -108,3 +108,9 @@ export GOPROXY=https://goproxy.cn
 win
 set GOPROXY=https://goproxy.cn
 ```
+
+代理设置完后，进入v2/cmd/
+```
+go install .\gopkgs\
+```
+你会发现bin下多出一个gopkgs.exe
