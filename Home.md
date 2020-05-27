@@ -24,7 +24,8 @@ https://github.com/rainsilence0911/wiki/wiki/%5B%E5%89%8D%E7%AB%AF%5DVue-compute
 
 ## GO
 [开发环境](https://github.com/rainsilence0911/wiki/wiki/%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85vscode)
-[Webassembly](https://github.com/rainsilence0911/wiki/wiki/%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85vscode)
+
+[Webassembly](https://github.com/rainsilence0911/wiki/wiki/Webassembly)
 
 ## 学习笔记
 [配置计算机视觉开发环境(python)](https://github.com/rainsilence0911/wiki/wiki/%E9%85%8D%E7%BD%AE%E8%AE%A1%E7%AE%97%E6%9C%BA%E8%A7%86%E8%A7%89%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83(python))
