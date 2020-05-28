@@ -1,5 +1,7 @@
 Generator是一个迭代器生成函数，其返回值是一个迭代器（Iterator），可用于异步调用。
 
+下面代码要编译成功，需要在tsconfig.json中"downlevelIteration": true
+
 ``` typescript
 
 interface IResult {
