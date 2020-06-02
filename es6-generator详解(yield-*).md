@@ -51,7 +51,7 @@ export default class GeneratorTest {
         let result: IteratorResult<unknown> = {
             done: false,
             value: undefined
-        };;
+        };
         while (true) {
             if (result.done) {
                 break;
