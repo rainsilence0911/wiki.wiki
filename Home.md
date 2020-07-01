@@ -27,6 +27,8 @@ https://github.com/rainsilence0911/wiki/wiki/es6-generator%E8%AF%A6%E8%A7%A3(yie
 
 [多线程-Volatile](https://github.com/rainsilence0911/wiki/wiki/%E5%A4%9A%E7%BA%BF%E7%A8%8B-volatile)
 
+[锁原理](https://github.com/rainsilence0911/wiki/wiki/%E9%94%81%E5%8E%9F%E7%90%86)
+
 ## GO
 [开发环境](https://github.com/rainsilence0911/wiki/wiki/%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85vscode)
 
