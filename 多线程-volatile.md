@@ -90,6 +90,9 @@ public class T01_ThreadVisibility {
   }
   
   ```
+原本x1, x2是紧挨着的。每次修改x1或者x2，必须要通知另外的cpu。
+加了padding，cacheline为64 字节。使得x1,x2位于不同的cache line。那么修改x1, x2不需要通知其他的cpu
+
 
   MESI
 
