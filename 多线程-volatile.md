@@ -49,6 +49,16 @@ public class T01_ThreadVisibility {
 ## 2.防止指令重排序
 
 ### 问题：DCL单例需不需要加volatile？
+DCL，double check lock 双重检查
+必须要加
+
+### 什么样的可以指令重排序
+happen before 8种
+as if serial
+
+### 如何禁止禁止指令重排序
+内存屏障 memory barrier
+JSR内存屏障
 
 ### CPU的基础知识
 
@@ -229,8 +239,6 @@ public class T01_ThreadVisibility {
       }
   }
   ```
-
-  
 
 ### volatile如何解决指令重排序
 
