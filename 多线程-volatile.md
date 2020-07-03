@@ -32,6 +32,8 @@ public class T01_ThreadVisibility {
     }
 }
 ```
+内存里有一块区域存了true，jvm会把true读入thread的本地内存。如果不加volatile，jvm每次读取变量，不会再原来的内存区域找，而只会在local memory里找
+
 
 ## 2.防止指令重排序
 
