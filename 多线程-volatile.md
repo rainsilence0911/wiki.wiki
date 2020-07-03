@@ -52,6 +52,11 @@ public class T01_ThreadVisibility {
   package com.mashibing.juc.c_028_FalseSharing;
   
   public class T02_CacheLinePadding {
+/*
+long为8个字节
+原本x1, x2是紧挨着的。每次修改x1或者x2，必须要通知另外的cpu。
+加了padding，cacheline为64 字节。使得x1,x2位于不同的cache line。那么修改x1, x2不需要通知其他的cpu
+*/
       private static class Padding {
           public volatile long p1, p2, p3, p4, p5, p6, p7; //
       }
@@ -90,9 +95,6 @@ public class T01_ThreadVisibility {
   }
   
   ```
-原本x1, x2是紧挨着的。每次修改x1或者x2，必须要通知另外的cpu。
-加了padding，cacheline为64 字节。使得x1,x2位于不同的cache line。那么修改x1, x2不需要通知其他的cpu
-
 
   MESI
 
