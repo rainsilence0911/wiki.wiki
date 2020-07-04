@@ -29,6 +29,8 @@ https://github.com/rainsilence0911/wiki/wiki/es6-generator%E8%AF%A6%E8%A7%A3(yie
 
 [锁原理](https://github.com/rainsilence0911/wiki/wiki/%E9%94%81%E5%8E%9F%E7%90%86)
 
+[阿里经典面试题系列 rpc调用多个服务，如何尽快返回](https://github.com/rainsilence0911/wiki/wiki/%5B%E9%98%BF%E9%87%8C%E7%BB%8F%E5%85%B8%E9%9D%A2%E8%AF%95%E9%A2%98%5D%E5%A4%9A%E7%BA%BF%E7%A8%8B%E8%B0%83%E7%94%A8%E8%BF%9C%E7%A8%8B%E6%9C%8D%E5%8A%A1%E5%B9%B6%E5%B0%BD%E5%8F%AF%E8%83%BD%E5%BF%AB%E7%9A%84%E8%BF%94%E5%9B%9E)
+
 ## GO
 [开发环境](https://github.com/rainsilence0911/wiki/wiki/%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85vscode)
 
