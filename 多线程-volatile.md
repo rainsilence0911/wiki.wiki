@@ -263,6 +263,7 @@ int field_offset = cache->f2_as_index();
 orderaccess_linux_x86.inline.hpp
 
 ```c++
+// lock有两个作用，1.锁总线或者北桥信号，2.直接标记其他cpu的缓存行失效
 inline void OrderAccess::fence() {
   if (os::is_MP()) {
     // always use locked addl since mfence is sometimes expensive
