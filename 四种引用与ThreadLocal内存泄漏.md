@@ -114,5 +114,53 @@ public class PhantomReferenceTest {
 ```
 
 # ThreadLocal
+## ThreadLocal是什么？
 ``` java
+public class ThreadLocalTest {
+    public static void main(String args[]) {
+        ThreadLocal<String> t = new ThreadLocal<>();
+
+        new Thread(() -> {
+            try {
+                Thread.currentThread().sleep(2000);
+            } catch (InterruptedException e) {
+                // TODO Auto-generated catch block
+                e.printStackTrace();
+            }
+            t.get();
+        }).start();
+
+        new Thread(() -> {
+            t.set("John");
+        }).start();
+    }
+}
 ```
+上面的例子t.get是取不出任何内容的。因为ThreadLocal本身不是容器。从以下的代码可以看出，set是保存进了当前线程。
+
+``` java
+    public void set(T value) {
+        Thread t = Thread.currentThread();
+        ThreadLocalMap map = getMap(t);
+        if (map != null)
+            map.set(this, value);
+        else
+            createMap(t, value);
+    }
+```
+
+所以t.set相当于 在map里创建了一个key为t，value为set参数的entry。你可以看到key是WeakReference。这样就可以做到t =null的时候，key会被自动释放。但是value依然是强引用。所以虽然key不会内存泄漏，但是value依然存在内存泄漏
+
+``` java
+        static class Entry extends WeakReference<ThreadLocal<?>> {
+            /** The value associated with this ThreadLocal. */
+            Object value;
+
+            Entry(ThreadLocal<?> k, Object v) {
+                super(k);
+                value = v;
+            }
+        }
+```
+
+所以，我们在使用完ThreadLocal必须调用t。remove，防止内存泄漏
