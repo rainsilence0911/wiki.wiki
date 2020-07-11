@@ -62,3 +62,43 @@ public static void main(String args[]) {
     System.out.println(idMap);
 }
 ```
+
+## 基于DB的自增主键方案(绝对不要用)
+### 实现原理
+基于mysql，最简单的方案是基于auto_increment来生成全局唯一递增Id。但是高并发场景下，数据库压力大，存在单点宕机风险
+
+
+### 优点
+实现简单，基于数据库底层机制
+
+### 缺点
+高并发场景下，数据库压力大，存在单点宕机风险
+
+``` sql
+CREATE TABLE `seq_id` (
+    `id` bigint(20) NOT NULL AUTO_INCREMENT
+    `value` varchar(1) DEFAULT NULL
+    PRIMARY KEY (`id`)
+) ENGINE=MyISAM AUTO_INCREMENT=821 DEFAULT CHARSET=utf-8;
+```
+
+## 基于DB号段的方案
+### 实现原理
+每次向db申请一个号段，加载到内存中，然后以自增的方式来生成id。这个号段用完后，再次向db申请号段。这样对db的压力就减轻了很多，同时内存中直接生成id。对数据库申请新号段，对max_id做一次update操作update max_id=max_id+step。update成功则代表新号段获取成功。新号段的范围是(max_id, max_id + step]
+
+### 优点
+利用了缓存，减轻了DB的压力，性能提升
+
+### 缺点
+依然存在高并发场景下DB的性能瓶颈，ID最大值的限制
+
+``` sql
+CREATE TABLE `id_generator` (
+    `id` int(10) NOT NULL AUTO_INCREMENT,
+    `max_id` bigint(20) NOT NULL COMMENT `当前最大ID`,
+    `step` bigint(20) NOT NULL COMMENT `号段步长`,
+    `biz_code` varchar(16) DEFAULT NULL COMMENT `业务编码`,
+    PRIMARY KEY (`id`),
+    UNIQUE KEY `biz_code`(`biz_code`) USING BTREE
+) ENGINE=INNODB AUTO_INCREMENT=2 DEFAULT CHARSET=utf-8;
+```
