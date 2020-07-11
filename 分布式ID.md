@@ -119,3 +119,7 @@ CREATE TABLE `id_generator` (
 
 ## 基于snowflake
 就是一开始所讲的。
+
+## 基于zookeeper
+### 原理
+利用zookeeper中顺序节点的特性，制作分布式序列号生成器。
