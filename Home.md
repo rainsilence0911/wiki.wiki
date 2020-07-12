@@ -39,6 +39,8 @@ https://github.com/rainsilence0911/wiki/wiki/es6-generator%E8%AF%A6%E8%A7%A3(yie
 
 [分布式ID](https://github.com/rainsilence0911/wiki/wiki/%E5%88%86%E5%B8%83%E5%BC%8FID)
 
+[分布式事务](https://github.com/rainsilence0911/wiki/wiki/%E5%88%86%E5%B8%83%E5%BC%8FID)
+
 ## GO
 [开发环境](https://github.com/rainsilence0911/wiki/wiki/%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E5%AE%89%E8%A3%85vscode)
 
