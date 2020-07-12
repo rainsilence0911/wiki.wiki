@@ -1,3 +1,5 @@
+# 由于github对国内不友好，图床老是挂，所以wiki现统一移动到https://gitee.com/rainsilence/wiki，git上废弃
+
 ## 性能优化相关
 [\[前端\]调优方法总结](https://github.com/rainsilence0911/wiki/wiki/%5B%E5%89%8D%E7%AB%AF%5D%E8%B0%83%E4%BC%98%E6%96%B9%E6%B3%95%E6%80%BB%E7%BB%93)
 
